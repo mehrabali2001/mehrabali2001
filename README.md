@@ -1,13 +1,22 @@
-# Hi, I'm Mehrab Ali 👋
+# Hi, I'm MD Mehrab Ali 👋
 
-Web Developer building responsive frontend interfaces, multi-page websites, and full-stack web applications.
+**Frontend Developer | React.js | MERN Stack**  
+📍 **Delhi, India** | 🟢 **Immediate Joiner (Open to Work)**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0A66C2?style=for-the-badge&logo=netlify&logoColor=white)](https://beamish-kitsune-ccaa34.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-mehrabali0066%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehrabali0066@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-mehrabali2001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehrabali2001)
+
+## 🛠️ Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React.js](https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 ## 🌐 Live Projects Portfolio
@@ -30,5 +39,9 @@ Web Developer building responsive frontend interfaces, multi-page websites, and 
 - **Node.js Interactive Form App** (`Node.js / Express`) — [Repo](https://github.com/mehrabali2001/node.js-form)
 - **Green Corner Advisory** (`PHP / JS`) — [Repo](https://github.com/mehrabali2001/Green-corner-advirsory)
 
----
-*Connect on GitHub: [@mehrabali2001](https://github.com/mehrabali2001)*
+## 📫 Contact Me
+
+- **Portfolio:** [https://beamish-kitsune-ccaa34.netlify.app/](https://beamish-kitsune-ccaa34.netlify.app/)
+- **Email:** [mehrabali0066@gmail.com](mailto:mehrabali0066@gmail.com)
+- **Phone / WhatsApp:** +91 9350393758
+- **Location:** Delhi, India *(Immediate Joiner)*
